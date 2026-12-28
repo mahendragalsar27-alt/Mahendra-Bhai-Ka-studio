@@ -1,19 +1,19 @@
 # Voice settings
 
-- Har male character: **Rian**
+- Har male character: **Bunty**
 - Har female character: **Kanika**
 - Ek character ki voice poore video mein same rahegi.
 - Voice na mile toh koi doosri voice use nahi karni, pehle Mahendra se poochhna hai.
 
 ## Script format
 
-    [BOY | Rian] अरे! ये क्या हो गया?
+    [BOY | Bunty] अरे! ये क्या हो गया?
     [GIRL | Kanika] घबराओ मत, मैं देखती हूँ।
 
 ## ClipMint mein audio banana (manual)
 
 1. clipmintai.com ka Text to Speech kholo.
-2. "Search voice by name" mein naam likho aur Use dabao. Rian (रियान) chuno, Brian nahi. Female ke liye Kanika (कनिका).
+2. "Search voice by name" mein naam likho aur Use dabao. Male ke liye Bunty (बंटी). Female ke liye Kanika (कनिका).
 3. Us character ki saari lines generate karke MP3 download karo.
 4. Har video mein pitch / emotion setting same rakho.
 
