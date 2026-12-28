@@ -1,0 +1,26 @@
+# Voice settings
+
+- Har male character: **Rian**
+- Har female character: **Kanika**
+- Ek character ki voice poore video mein same rahegi.
+- Voice na mile toh koi doosri voice use nahi karni, pehle Mahendra se poochhna hai.
+
+## Script format
+
+    [BOY | Rian] अरे! ये क्या हो गया?
+    [GIRL | Kanika] घबराओ मत, मैं देखती हूँ।
+
+## ClipMint mein audio banana (manual)
+
+1. clipmintai.com ka Text to Speech kholo.
+2. Voice list mein Rian ya Kanika chuno. Na dikhe toh ruk jao.
+3. Us character ki saari lines generate karke MP3 download karo.
+4. Har video mein pitch / emotion setting same rakho.
+
+Hindi lines Devanagari mein likho. ClipMint ke hisaab se [pause], [whisper],
+[breath], [emphasis] jaise cues delivery badalte hain.
+
+## Status
+
+Ye sirf saved settings hain. Koi API connected nahi hai, aur abhi repo mein
+video banane wala code bhi nahi hai jo inhe apne aap padhe.
