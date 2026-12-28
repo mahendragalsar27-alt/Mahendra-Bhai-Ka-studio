@@ -1,0 +1,37 @@
+name: Kokoro Hindi voice
+
+on:
+  push:
+    branches: [voice-settings]
+    paths: ["voice/script.txt", "voice/kokoro_tts.py", ".github/workflows/kokoro.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kokoro-voice
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install free tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro==0.9.4 soundfile
+      - name: Make MP3
+        run: |
+          python voice/kokoro_tts.py
+          for v in hm_omega hm_psi; do ffmpeg -v error -y -i voice/$v.wav -b:a 128k voice/$v.mp3; done
+      - name: Save MP3
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voice/hm_omega.mp3 voice/hm_psi.mp3
+          git diff --cached --quiet || { git commit -qm "Update Kokoro MP3"; git pull -q --rebase; git push -q; }
