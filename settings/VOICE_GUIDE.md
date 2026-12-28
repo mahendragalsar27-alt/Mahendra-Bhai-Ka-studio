@@ -13,7 +13,7 @@
 ## ClipMint mein audio banana (manual)
 
 1. clipmintai.com ka Text to Speech kholo.
-2. Voice list mein Rian ya Kanika chuno. Na dikhe toh ruk jao.
+2. "Search voice by name" mein naam likho aur Use dabao. Rian (रियान) chuno, Brian nahi. Female ke liye Kanika (कनिका).
 3. Us character ki saari lines generate karke MP3 download karo.
 4. Har video mein pitch / emotion setting same rakho.
 

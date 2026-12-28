@@ -1,8 +1,8 @@
 {
   "language": "hi-IN",
   "characters": {
-    "male": { "voice_name": "Rian", "voice_id": null, "verified_in_clipmint": false },
-    "female": { "voice_name": "Kanika", "voice_id": null, "verified_in_clipmint": false }
+    "male": { "voice_name": "Rian", "voice_id": null, "verified_in_clipmint": true },
+    "female": { "voice_name": "Kanika", "voice_id": null, "verified_in_clipmint": true }
   },
   "rules": {
     "assign_by": "character_gender",
@@ -14,6 +14,6 @@
     "provider": "ClipMint AI (https://clipmintai.com)",
     "method": "manual",
     "api_connected": false,
-    "note": "28 Dec 2026: no official API or developer integration found on the public site."
+    "note": "28 Dec 2026: Rian and Kanika confirmed in the ClipMint voice list from the owner's screenshots. No official API found on the public site."
   }
 }
