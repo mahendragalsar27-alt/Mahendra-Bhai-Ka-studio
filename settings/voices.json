@@ -2,7 +2,7 @@
   "language": "hi-IN",
   "characters": {
     "male": { "voice_name": "Bunty", "voice_id": null, "verified_in_clipmint": true },
-    "female": { "voice_name": "Kanika", "voice_id": null, "verified_in_clipmint": true }
+    "female": { "voice_name": "Bunty", "voice_id": null, "verified_in_clipmint": true }
   },
   "rules": {
     "assign_by": "character_gender",
@@ -14,6 +14,6 @@
     "provider": "ClipMint AI (https://clipmintai.com)",
     "method": "manual",
     "api_connected": false,
-    "note": "28 Dec 2026: Rian and Kanika (and later Bunty, chosen by the owner for male characters) seen in the ClipMint voice list from the owner's screenshots. No official API found on the public site."
+    "note": "28 Dec 2026: owner wants Bunty only, for all characters. Seen in the ClipMint voice list. No official API found on the public site."
   }
 }
